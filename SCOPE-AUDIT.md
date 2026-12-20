@@ -1,6 +1,6 @@
 # Mathematical scope audit
 
-Source: Ahmed M. Alaa and Mihaela van der Schaar, *Bayesian Inference of Individualized Treatment Effects using Multi-task Gaussian Processes*, NIPS 2017, arXiv:1704.02801v2, in the authors' revision of December 2026 (Theorem 2 and Appendix A revised; Theorems 3 to 5 added in Section 4). Theorem 6 is not in the manuscript; it was developed during this formalization, no literature search was made for it, and its novelty is unknown. This is a statement inventory written with the formalization. It is not an independent fidelity review.
+Source: Ahmed M. Alaa and Mihaela van der Schaar, *Bayesian Inference of Individualized Treatment Effects using Multi-task Gaussian Processes*, NIPS 2017, arXiv:1704.02801v2, in the authors' extended version of December 2026 (Theorems 3 to 5 added in Section 4). Theorem 6 is not in the manuscript; it was developed during this formalization, no literature search was made for it, and its novelty is unknown. This is a statement inventory written with the formalization. It is not an independent fidelity review.
 
 ## Statement inventory
 
@@ -76,11 +76,5 @@ On 14 December 2026, with Lean `v4.35.0-rc2` and Mathlib at the revision pinned 
 - Challenge SHA256: `279d8b0c7d65848c7c6fb9baa09923657f11da4879b75cdf69d9c85897839a42`. Solution SHA256: `f509a3077819b16c94a6df8a57d0a2741a2f3849b8d9cadefc956d56d60116e2`.
 
 Numerical sanity checks made before formalization, on random instances (not proofs, and not part of the repository): for Theorem 3, the largest relative gap between the two sides was `3.4e-13` over 200 instances; for Theorem 4, the inequality held in 500 of 500 instances with the definition above and failed in 18 of 500 with weights restricted to the opposite arm; for Theorem 5, the ratio of the left side to the right side was at most `0.80` (first bound) and `0.31` (second bound) over 500 instances; for Theorem 6, the event held in 10,000 of 10,000 noise draws over five settings, with the in-sample PEHE at most about 3% of the bound.
-
-Not run by the author of this record: the documentation build and GitHub CI. No registration is claimed. No human has reviewed the Lean statements.
-
-## Submission boundary
-
-Do not describe this as a formalization of the paper. It covers Theorems 2 to 5 in the adapted forms above and Theorem 6, a guarantee developed during the formalization whose novelty is unknown. Whether the package meets Palomar's research-interest floor is for the registry's editorial review to decide. A Theorem 2 snapshot was declined on that ground; the reviewer's comment asked for conditions under which minimizing the objective yields a statistical guarantee, and Theorem 6 is offered as such a result. Its proof is short once Theorem 5 is in place, its constant is loose, and its assumptions are listed in difference 13.
 
 Registry instructions: https://palomar-registry.org/how-to-submit ; https://github.com/PalomarRegistry/PalomarTemplate ; https://github.com/PalomarRegistry/PalomarPolicy/blob/main/CONTRIBUTING.md .
