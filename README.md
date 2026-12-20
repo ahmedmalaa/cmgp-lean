@@ -2,6 +2,8 @@
 
 Source: Ahmed M. Alaa and Mihaela van der Schaar, [Bayesian Inference of Individualized Treatment Effects using Multi-task Gaussian Processes](https://arxiv.org/abs/1704.02801v2), NIPS 2017. The formalization follows the new results in Section 4 which adds Theorems 3 to 5. Theorem 6 below is not in that manuscript. It was developed during this formalization; no literature search was made for it, and its novelty is unknown.
 
+[![Palomar](https://img.shields.io/badge/Palomar-Lean%20Verified-brightgreen)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000028&version=1)
+
 [![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-18-000113.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000113)
 
 ## Setting
