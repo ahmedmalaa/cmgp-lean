@@ -143,8 +143,6 @@ ruby scripts/validate-formalization.rb
 
 `verify-comparator.sh` needs Linux with `bwrap`. `Challenge.lean` is above the registry's advisory size of 300 lines and 32 KiB and below its limits. Local checks on 14 December 2026 are recorded in SCOPE-AUDIT.md, with the SHA256 of `Challenge.lean` and `Solution.lean`. A local check is not Palomar acceptance.
 
-To submit, push the final commit and [open the submission form](https://submit.palomar-registry.org/) with its full 40-character SHA.
-
 ## Provenance and review
 
 The manuscript states that Theorems 3 to 5 were derived using Claude Opus 5.5 (Anthropic) and revised by the authors. Theorem 6 was developed during this formalization by an AI agent (Claude Fable 5.2, Anthropic), which also wrote the Lean statements, the definitions and the proofs; Lean checked them. No literature search was made for Theorem 6 and no claim of novelty is made. No human review of the Lean statements had been carried out when this snapshot was prepared; `formalization.yaml` records this and should be updated when the maintainer has read them. An earlier snapshot with the Theorem 2 statements alone was declined by Palomar on research interest; the package with Theorems 3 to 6 passed Palomar's mechanical verification twice, and this snapshot revises its documentation in response to the second editorial review. The Lean definitions, statements and proofs are unchanged from the verified snapshots; only comments and prose differ.
