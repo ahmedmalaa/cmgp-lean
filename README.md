@@ -2,6 +2,8 @@
 
 Source: Ahmed M. Alaa and Mihaela van der Schaar, [Bayesian Inference of Individualized Treatment Effects using Multi-task Gaussian Processes](https://arxiv.org/abs/1704.02801v2), NIPS 2017. The formalization follows the new results in Section 4 which adds Theorems 3 to 5. Theorem 6 below is not in that manuscript. It was developed during this formalization; no literature search was made for it, and its novelty is unknown.
 
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-18-000113.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000113)
+
 ## Setting
 
 Each of `n` subjects has features `X_i`, a treatment assignment `W_i ∈ {0, 1}` and potential outcomes `Y_i^(w) = f_w(X_i) + ε_{i,w}`. The factual outcome `Y_i^(W_i)` is observed; the counterfactual outcome `Y_i^(1-W_i)` is not. The individualized treatment effect is the latent difference `T = f_1 - f_0`. The paper places a multi-task Gaussian process prior `f ∼ GP(0, K_θ)` on `f = (f_0, f_1)`.
