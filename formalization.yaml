@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Risk-based empirical Bayes for multi-task Gaussian process causal inference: risk identity, regularization, balancing, PEHE bounds and a guarantee for the selected hyper-parameter"
+  name: "Risk-based Empirical Bayes for Causal Inference with Multi-task Gaussian Process"
   description: >-
     Lean 4 formalization of Theorems 2 to 5 of the December 2026 revision of Alaa and van der
     Schaar, "Bayesian Inference of Individualized Treatment Effects using Multi-task Gaussian
